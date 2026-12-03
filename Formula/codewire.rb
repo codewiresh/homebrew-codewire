@@ -5,26 +5,26 @@
 class Codewire < Formula
   desc "Run coding agents in cloud and local sandboxes"
   homepage "https://codewire.sh"
-  version "0.4.50"
+  version "0.4.51"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://releases.codewire.sh/cw/v1/blobs/sha256/e37a6a0712ec4a6584eafde5faf2b2127acbc17d44338568f620eafcdad92186"
-      sha256 "e37a6a0712ec4a6584eafde5faf2b2127acbc17d44338568f620eafcdad92186"
+      url "https://releases.codewire.sh/cw/v1/blobs/sha256/f2f02f7f3430ff3cbcd9fb3e7a9a0d2d2408645213dfce3f296427bf1448383f"
+      sha256 "f2f02f7f3430ff3cbcd9fb3e7a9a0d2d2408645213dfce3f296427bf1448383f"
     else
-      url "https://releases.codewire.sh/cw/v1/blobs/sha256/1ff417f171bc322f03ecb48c517e0d257b56cbf42e93a39ded695632ee34e8b9"
-      sha256 "1ff417f171bc322f03ecb48c517e0d257b56cbf42e93a39ded695632ee34e8b9"
+      url "https://releases.codewire.sh/cw/v1/blobs/sha256/32db9d3cfa072df268d42f1bf4b7911c141a249be535e53ed324983ccd26e37d"
+      sha256 "32db9d3cfa072df268d42f1bf4b7911c141a249be535e53ed324983ccd26e37d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://releases.codewire.sh/cw/v1/blobs/sha256/97bf5a4c285beb1152792073e228654bafa37f41c7f39c4fdeb39239b66c1240"
-      sha256 "97bf5a4c285beb1152792073e228654bafa37f41c7f39c4fdeb39239b66c1240"
+      url "https://releases.codewire.sh/cw/v1/blobs/sha256/3c1303f62d6889bbff727b35e2ae2b973403ef269e7c72d842c8fef8d435cc94"
+      sha256 "3c1303f62d6889bbff727b35e2ae2b973403ef269e7c72d842c8fef8d435cc94"
     else
-      url "https://releases.codewire.sh/cw/v1/blobs/sha256/f3081d197cd5f558e2db3e2ab8edee71c227501ede2651602f6d120b2cd615dd"
-      sha256 "f3081d197cd5f558e2db3e2ab8edee71c227501ede2651602f6d120b2cd615dd"
+      url "https://releases.codewire.sh/cw/v1/blobs/sha256/2212426a6ab02aca4360244f8e9417058d97aa90db466ab85ef75c345982fc90"
+      sha256 "2212426a6ab02aca4360244f8e9417058d97aa90db466ab85ef75c345982fc90"
     end
   end
 
